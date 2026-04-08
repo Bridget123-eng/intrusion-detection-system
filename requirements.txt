@@ -1,0 +1,5 @@
+pandas
+numpy
+scikit-learn
+scapy
+python-dotenv
